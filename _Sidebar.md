@@ -1,4 +1,4 @@
-### Introduction
+### 1. Introduction
 
 [Overview](Overview)
 
@@ -6,10 +6,10 @@
 
 [Benchmark](Benchmark)
 
-### Architectures
+### 2. Architectures
 
-### Usage
+### 3. Usage
 
-### User Guide
+### 4. User Guide
 
-### Admin Guide
+### 5. Admin Guide
