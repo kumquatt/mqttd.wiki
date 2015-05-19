@@ -1,1 +1,1 @@
-Author: Wonsuk Yang before30@gmail.com , Injae Yeo  
+Author: before30@gmail.com , 
