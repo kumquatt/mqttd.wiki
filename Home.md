@@ -1,6 +1,5 @@
-### Introduction
+## Introduction
 
-***
 
 [Overview](Overview)
 
