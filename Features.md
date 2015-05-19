@@ -1,0 +1,17 @@
+- [x] Full MQTT V3.1.1 protocol specification support
+- [x] QoS0, QoS1, QoS2 Publish and Subscribe
+- [x] Session Management and Offline Message
+- [x] Retained Message Support
+- [x] Last Will Message Support
+- [x] Overlapping Subscribe Support
+- [x] Wildcard Topic Subscribe Support
+- [ ] $(System) Topic Support
+- [x] Passed eclipse paho interoperability tests
+- [ ] TCP/SSL Connection Support
+- [ ] $(System) Topic for status
+- [ ] Web admin plugin
+- [ ] Client Authentication with client Id, ip address
+- [ ] Client Authentication with username, password
+- [ ] Client ACL control with ip address, client Id, username, topics
+- [ ] Broker Clustering
+- [ ] 500K+ concurrent clients connections per server
